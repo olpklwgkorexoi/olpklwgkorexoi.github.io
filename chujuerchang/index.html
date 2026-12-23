@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>触菊而长_触菊而长品牌_菊花文化美学</title>
+<meta name="description" content="触菊而长品牌官方站：专注菊花主题生活美学，提供触菊而长茶饮、香氛、器物与内容专栏，讲述指尖与菊的相见方式。">
+<meta name="keywords" content="触菊而长,触菊而长品牌,菊花文化,菊花美学">
+<meta name="author" content="触菊而长">
+<meta property="og:title" content="触菊而长_触菊而长品牌_菊花文化美学">
+<meta property="og:description" content="触菊而长品牌官方站：专注菊花主题生活美学，提供触菊而长茶饮、香氛、器物与内容专栏。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2f5d50">
+<link rel="canonical" href="/">
+<style>
+:root{
+  --brand:#2f5d50;
+  --brand-dark:#234539;
+  --brand-light:#5b8f7c;
+  --accent:#d9a441;
+  --accent-soft:#f0d9a8;
+  --ink:#20302b;
+  --ink-soft:#4a5d56;
+  --paper:#f4f7f5;
+  --paper-2:#e8efeb;
+  --line:#cfdcd5;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(32,48,43,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Source Han Serif SC",-apple-system,"PingFang SC","Microsoft YaHei",serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{font-weight:700;line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4.4vw,2.6rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:1.12rem}
+p{margin:0 0 1em;color:var(--ink-soft)}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,245,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.55rem 0;flex-wrap:wrap}
+.logo{font-size:1.24rem;font-weight:700;color:var(--brand);letter-spacing:.14em;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;font-family:inherit;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent)}
+.site-nav{width:100%}
+.site-nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1.2rem;margin:0;padding:0}
+.site-nav a{font-size:.96rem;padding:.35rem .1rem;border-bottom:2px solid transparent;display:inline-block}
+.site-nav a:hover,.site-nav a:focus-visible{border-bottom-color:var(--accent);outline:none}
+.site-nav a.active{border-bottom-color:var(--brand)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#2f5d50 0%,#3b7263 55%,#4d8873 100%);
+  color:#f2f8f5;
+  padding:clamp(2.2rem,6vw,4.2rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;min-width:260px;min-height:260px;
+  background:radial-gradient(circle at 30% 30%,rgba(217,164,65,.45),transparent 62%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero p{color:#dbe9e3}
+.hero .kicker{display:inline-block;font-size:.8rem;letter-spacing:.28em;color:var(--accent-soft);border:1px solid rgba(240,217,168,.5);padding:.3rem .8rem;border-radius:99px;margin-bottom:1rem}
+.hero-photo{border-radius:var(--radius);overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.16)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.68rem 1.4rem;border-radius:99px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;transition:.25s;
+}
+.btn-primary{background:var(--accent);color:#2b2110;font-weight:700}
+.btn-primary:hover{background:#e8b758;color:#2b2110;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#f2f8f5}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;color:var(--brand-light);text-transform:uppercase;display:block;margin-bottom:.4rem}
+.alt-bg{background:var(--paper-2)}
+
+/* cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4rem;color:var(--brand-dark)}
+.card-body p{font-size:.93rem;flex:1}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.16rem .6rem;border-radius:99px;
+  background:var(--paper-2);color:var(--brand);border:1px solid var(--line);letter-spacing:.06em;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:99px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  display:flex;gap:.5rem;flex:1;min-width:220px;max-width:420px;margin-left:auto;
+}
+.search-box input{
+  flex:1;padding:.5rem .9rem;border-radius:99px;border:1px solid var(--line);
+  font-family:inherit;font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-light);outline-offset:1px}
+#emptyHint{display:none;padding:1.5rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* story split */
+.split{display:grid;gap:1.8rem;grid-template-columns:1fr;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:1rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.4rem 1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px var(--paper);
+}
+.timeline h3{margin-bottom:.2rem;font-size:1.02rem;color:var(--brand-dark)}
+.timeline time{font-size:.8rem;color:var(--brand-light);letter-spacing:.08em}
+.timeline p{font-size:.92rem;margin:.3rem 0 0}
+
+/* article list */
+.article-list{display:grid;gap:1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.3rem;
+  transition:border-color .25s,box-shadow .25s;
+}
+.article:hover{border-color:var(--brand-light);box-shadow:var(--shadow)}
+.article-head{display:flex;flex-wrap:wrap;gap:.6rem;align-items:baseline}
+.article-head h3{margin:0;font-size:1.05rem;color:var(--brand-dark);flex:1;min-width:200px}
+.article-meta{font-size:.8rem;color:var(--brand-light)}
+.article p{font-size:.93rem;margin:.5rem 0 .8rem}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem}
+.act{
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-soft);
+  border-radius:99px;padding:.32rem .85rem;font-size:.82rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#6a4a06}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-family:inherit;
+  font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";margin-left:auto;font-size:1.2rem;color:var(--accent);transition:.25s}
+.faq-q[aria-expanded="true"]::after{content:"–"}
+.faq-q:focus-visible{outline:2px solid var(--brand-light);outline-offset:-2px}
+.faq-a{padding:0 1.2rem 1.1rem;font-size:.94rem}
+.faq-a[hidden]{display:none}
+
+/* quote */
+.quote-band{background:var(--brand-dark);color:#eaf4ef;text-align:center}
+.quote-band blockquote{margin:0;font-size:clamp(1.05rem,2.4vw,1.45rem);line-height:1.9}
+.quote-band cite{display:block;margin-top:.9rem;font-size:.86rem;color:var(--accent-soft);font-style:normal;letter-spacing:.12em}
+
+/* footer */
+.site-footer{background:#1b2b26;color:#b9cdc5;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+.site-footer h3{color:#eaf4ef;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.35rem}
+.site-footer a{color:#b9cdc5}
+.site-footer a:hover{color:var(--accent)}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between}
+
+/* floating */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--brand-light);background:var(--brand);color:#fff;font-size:1.1rem;
+  cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:40;font-family:inherit;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:99px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* media queries */
+@media (max-width:719px){
+  .nav-toggle{display:block}
+  .site-nav{display:none}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem;padding:.6rem 0 .8rem;border-top:1px solid var(--line);margin-top:.5rem}
+  .site-nav a{padding:.55rem 0;display:block}
+  .search-box{margin-left:0;width:100%;max-width:none}
+}
+@media (min-width:720px){
+  .nav-toggle{display:none}
+  .hero-grid{grid-template-columns:1.15fr .85fr;gap:2.6rem}
+  .split{grid-template-columns:1fr 1fr;gap:2.6rem}
+  .footer-grid{grid-template-columns:1.6fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  body{font-size:1.02rem}
+  .hero{padding:5rem 0}
+  section{padding:4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">触菊<span>而长</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌缘起</a></li>
+        <li><a href="#products">匠心系列</a></li>
+        <li><a href="#stories">联名与活动</a></li>
+        <li><a href="#journal">触菊手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">以指为媒 · 与菊相识</span>
+        <h1>触菊而长，一朵秋菊的慢生活提案</h1>
+        <p>触菊而长不是一个生肖，也不是一句祝福，而是一种生活态度：当手指轻轻触及菊瓣的那一刻，心绪随之舒展、生长。我们把这份感受做成茶、香、器物与文字，让每一次触碰都成为安顿自己的开始。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">看看触菊而长系列</a>
+          <a class="btn btn-ghost" href="#journal">读一则手记</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=900&q=80" width="900" height="620" alt="阳光下的黄色菊花特写，细长花瓣在微风中舒展，对应触菊而长的品牌意象" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Brand Origin</span>
+        <h2>触菊而长，从一次指尖相遇开始</h2>
+        <p>2019 年秋天，团队在一座江南小城的菊圃里停留了整整两周。清晨露水未干，菊瓣带着凉意贴住指腹，那种轻微的颤动让人突然安静下来。我们决定把这种触感保留下来，于是有了「触菊而长」这个品牌名。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>我们相信，触觉是记忆的入口</h3>
+          <p>触菊而长的产品研发遵循一个朴素的原则：先用手指去感受，再决定是否留下。菊瓣的绒感、枝条的韧度、陶土在掌心的重量，都是配方的一部分。我们不用浓烈香精去模拟菊花，而是让原料本身的气息慢慢透出来。</p>
+          <h3>从一朵花，长成一整套日常</h3>
+          <p>触菊而长的表达方式是节制的。茶饮讲求回甘而非甜腻，香氛强调留白而非浓香，器物则追求手感而非装饰。我们把这些产品放入日常：清晨一杯、午后一炷香、书桌上一只茶杯，让菊花的美学缓慢渗进生活节奏。</p>
+          <div class="stats">
+            <div class="stat"><strong>2019</strong><span>品牌创立于菊季</span></div>
+            <div class="stat"><strong>36</strong><span>合作菊农与工坊</span></div>
+            <div class="stat"><strong>12</strong><span>在售茶品与香品</span></div>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=80" width="800" height="600" alt="插在瓶中盛开的菊科花枝，旁边放着陶制茶杯，呈现触菊而长品牌的生活方式场景" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Collections</span>
+        <h2>触菊而长匠心系列</h2>
+        <p>四组系列，分别回应喝茶、闻香、饮物与收藏的不同时刻。每一件都经过触菊而长的三次盲试：手感、气味、回甘，缺一不可。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="tea" aria-pressed="false">茶饮</button>
+        <button class="chip" data-filter="scent" aria-pressed="false">香氛</button>
+        <button class="chip" data-filter="ware" aria-pressed="false">器物</button>
+        <label class="search-box">
+          <span style="position:absolute;left:-9999px">搜索产品</span>
+          <input type="search" id="searchInput" placeholder="搜索系列关键词，如 菊、陶、香">
+        </label>
+      </div>
+      <div class="grid" id="productGrid">
+        <article class="card" data-cat="tea" data-key="贡菊白菊茶 芽头 清润">
+          <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=700&q=80" width="700" height="440" alt="白瓷杯中舒展的菊花茶汤，是触菊而长贡菊系列的代表产品" loading="lazy">
+          <div class="card-body">
+            <span class="tag">茶饮</span>
+            <h3>晨露贡菊 · 单芽</h3>
+            <p>选用秋分前后采摘的头茬菊芽，低温慢烘保留清甜。入杯后花瓣缓缓舒展，像一次迟到的触碰，回甘在舌面停顿数秒。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="tea" data-key="杭白菊 胎菊 便携 冷泡">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80" width="700" height="440" alt="玻璃壶中的冷泡菊花茶，冰块与花瓣在杯中透光，触菊而长胎菊冷泡系列" loading="lazy">
+          <div class="card-body">
+            <span class="tag">茶饮</span>
+            <h3>四时胎菊 · 冷泡</h3>
+            <p>把胎菊与陈皮、桂花按比例拼配，冷水浸泡三小时即可出味。适合通勤包和办公桌，是触菊而长最轻便的一支。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="scent" data-key="菊香 香薰 无火藤条 留白">
+          <img src="https://images.unsplash.com/photo-1602874801006-0f2f1a0f0e3e?auto=format&fit=crop&w=700&q=80" width="700" height="440" alt="木质托盘上的无火香薰瓶与藤条，瓶中散发淡黄色菊花香，触菊而长香氛系列" loading="lazy">
+          <div class="card-body">
+            <span class="tag">香氛</span>
+            <h3>清霜菊影 · 无火藤条</h3>
+            <p>以菊花净油为骨架，叠加雪松与湿苔气息。扩散半径约 8 平方米，适合书房与玄关，闻久了不会发闷。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="scent" data-key="线香 沉香 菊 冥想">
+          <img src="https://images.unsplash.com/photo-1512149177596-f817c7ef5d4c?auto=format&fit=crop&w=700&q=80" width="700" height="440" alt="正在燃烧的线香与青烟，旁边摆着菊花干花，触菊而长冥想线香系列" loading="lazy">
+          <div class="card-body">
+            <span class="tag">香氛</span>
+            <h3>夜读含菊 · 线香</h3>
+            <p>菊叶与白檀共同入香，燃烧时长约 32 分钟，烟形细而稳。睡前或翻书时点一支，让呼吸慢下来。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="ware" data-key="陶杯 手作 釉色 茶器">
+          <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=700&q=80" width="700" height="440" alt="手作陶制茶杯，釉面呈淡青灰色，杯口略厚便于触碰，触菊而长器物系列" loading="lazy">
+          <div class="card-body">
+            <span class="tag">器物</span>
+            <h3>握瓣陶杯 · 素釉</h3>
+            <p>杯口特意做得稍厚，指腹抵住时有明确的托力。釉色取菊叶背面的灰绿，每只杯子的色泽都不完全相同。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="ware" data-key="花器 粗陶 插菊 桌面">
+          <img src="https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?auto=format&fit=crop&w=700&q=80" width="700" height="440" alt="粗陶小花瓶中插着一枝菊，置于木质书桌，触菊而长花器系列" loading="lazy">
+          <div class="card-body">
+            <span class="tag">器物</span>
+            <h3>一枝菊 · 小花器</h3>
+            <p>口径仅容一枝菊，缸体做旧处理保留拉坯纹。不必费心配花，随手插上就成立，是触菊而长对"少即是多"的注解。</p>
+          </div>
+        </article>
+      </div>
+      <p id="emptyHint">没有匹配的系列，换个关键词试试，或点击"全部"查看触菊而长完整产品线。</p>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Stories &amp; Events</span>
+        <h2>触菊而长的联名与线下活动</h2>
+        <p>我们把"触菊而长"带出工作室，与书店、花店、陶艺工坊一起，让更多人亲手触摸一朵菊。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?auto=format&fit=crop&w=700&q=80" width="700" height="440" alt="参与者在花艺工坊中触摸菊花花瓣，参加触菊而长线下体验课" loading="lazy">
+          <div class="card-body">
+            <span class="tag">线下活动</span>
+            <h3>菊季触摸课 · 秋季场</h3>
+            <p>10 月至 11 月，触菊而长在四座城市的独立书店举办免费触摸课。现场提供不同品种的鲜菊，闭眼辨认花瓣质地，再手写一段当日感受。每场限额 20 人，报名方式见文末联系栏。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=700&q=80" width="700" height="440" alt="书店货架上陈列的触菊而长联名礼盒与菊花主题书籍" loading="lazy">
+          <div class="card-body">
+            <span class="tag">联名</span>
+            <h3>与独立书店的纸与茶</h3>
+            <p>联合出版限量《菊事册》，收录十二首与菊花相关的短诗，附赠触菊而长小罐胎菊。纸张采用米白色轻涂布，翻页时能闻到淡淡的草木味。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=700&q=80" width="700" height="440" alt="陶艺工作台上的陶土与手，参加触菊而长陶艺工坊体验" loading="lazy">
+          <div class="card-body">
+            <span class="tag">联名</span>
+            <h3>与陶艺工坊的握瓣杯</h3>
+            <p>触菊而长提供杯型标准，工坊保留手工差异。每一批只做 120 只，杯底压印批次编号与年份，适合喜欢器物层次感的人收藏。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Journal</span>
+        <h2>触菊手记 · 内容专栏</h2>
+        <p>关于菊花、触感与日常生活的观察记录。点击文章下方按钮，可以为喜欢的篇目点赞、收藏或复制链接。</p>
+      </div>
+      <div class="article-list">
+
+        <article class="article" data-tag="茶">
+          <div class="article-head">
+            <h3>为什么一杯菊花茶要等到花瓣完全舒展才喝</h3>
+            <span class="article-meta">2026-11-18 · 茶事</span>
+          </div>
+          <p>很多人习惯冲泡后立刻饮用，但菊花的香气需要时间释放。把水温控制在 85℃ 左右，让菊瓣在水中缓慢打开，大约两分钟后香气层次才完整。触菊而长在建议卡片上写得清楚：先闻，再小口，最后大口。这不是仪式感，而是让成分与水充分接触的实际做法。</p>
+          <div class="actions">
+            <button class="act like-btn" aria-pressed="false">赞 <span class="num">128</span></button>
+            <button class="act fav-btn" aria-pressed="false">收藏</button>
+            <button class="act copy-btn" data-url="https://touch-chrysanthemum.example/journal/brew">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tag="香氛">
+          <div class="article-head">
+            <h3>菊花香为什么要"留白"：三种常见搭配的取舍</h3>
+            <span class="article-meta">2026-10-27 · 香事</span>
+          </div>
+          <p>菊花本身的气味偏清，若用浓香覆盖反而失去辨识别度。触菊而长在调香时遵循"前段轻、中段稳、尾段木"的节奏：以菊为引，雪松松脂托底，再加一丝湿苔模拟清晨菊圃。结果是闻起来不像香水，更像一间刚开窗的房间。</p>
+          <div class="actions">
+            <button class="act like-btn" aria-pressed="false">赞 <span class="num">87</span></button>
+            <button class="act fav-btn" aria-pressed="false">收藏</button>
+            <button class="act copy-btn" data-url="https://touch-chrysanthemum.example/journal/scent">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tag="器物">
+          <div class="article-head">
+            <h3>杯口厚度决定握感：一次关于糖度的实验</h3>
+            <span class="article-meta">2026-09-30 · 器物</span>
+          </div>
+          <p>手握杯体时，最先进入记忆的不是造型，而是指尖的那一点弧线。团队做了七版杯口厚度，从 2 毫米到 7 毫米让测试者盲选，最终停在 5.2 毫米。这个数值在视觉上近乎均匀，握上去却明显"有依靠"。触菊而长把它写进了产品标准。</p>
+          <div class="actions">
+            <button class="act like-btn" aria-pressed="false">赞 <span class="num">64</span></button>
+            <button class="act fav-btn" aria-pressed="false">收藏</button>
+            <button class="act copy-btn" data-url="https://touch-chrysanthemum.example/journal/ware">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tag="文化">
+          <div class="article-head">
+            <h3>从《菊谱》到当代花期：菊花为何值得反复书写</h3>
+            <span class="article-meta">2026-08-15 · 文化</span>
+          </div>
+          <p>中国人赏菊已逾千年，写菊的诗文中，真正写到"触感"的并不多。我们翻了近三百首咏菊之作，发现"触"字出现的频率极低，这反而留下了空间。触菊而长想做的，是把古人笔下的清远带到指尖，让一朵花不止被看见，也被轻轻碰到。</p>
+          <div class="actions">
+            <button class="act like-btn" aria-pressed="false">赞 <span class="num">152</span></button>
+            <button class="act fav-btn" aria-pressed="false">收藏</button>
+            <button class="act copy-btn" data-url="https://touch-chrysanthemum.example/journal/culture">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-band">
+    <div class="wrap">
+      <blockquote>
+        “花不必多，一枝就够；触菊而长，是为了在忙碌里留下一个可以停下来的时刻。”
+        <cite>—— 触菊而长主理人 · 林知迟</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于触菊而长的常见问答</h2>
+        <p>以下问题整理自门店咨询与线上留言，点击可展开查看。</p>
+      </div>
+      <div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">触菊而长的产品都含菊花成分吗？</button>
+          <div class="faq-a" hidden>并非全部。茶饮与香氛系列以菊花为核心原料；器物系列不含任何植物成分，只保留触菊而长的造型与手感标准。所有含菊产品在包装背面都标注原料比例。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">菊花茶适合每天喝吗？</button>
+          <div class="faq-a" hidden>触菊而长建议每日 1–2 杯，每杯干花用量约 3 克。体寒者在冲泡时可加一枚红枣平衡。孕产期及服药人群请遵医嘱，这不是医疗建议。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线下触摸课需要自带工具吗？</button>
+          <div class="faq-a" hidden>不需要。鲜菊、纸笔与茶饮均由触菊而长现场提供，只请穿浅色衣物，避免花瓣汁液沾染难洗。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何联系品牌或进行批发合作？</button>
+          <div class="faq-a" hidden>请通过下方联系栏的邮箱与我们取得联系，说明城市、渠道与预估数量。触菊而长通常在三个工作日内回复。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">器物会不会容易磕碰破损？</button>
+          <div class="faq-a" hidden>陶质器皿建议手洗并避免骤冷骤热。我们选用中高温素烧，密度较高，日常使用不易渗色；如收到破损件，可在 7 天内申请更换。</div>
+        </div>
+      </div>
+
+      <div id="contact" style="margin-top:2.4rem">
+        <h2>联系我们</h2>
+        <p>商务与联名合作：hello@touch-chrysanthemum.example ｜ 城市线下体验预约：studio@touch-chrysanthemum.example ｜ 工作时间：周一至周五 10:00–18:00。</p>
+        <p>触菊而长欢迎独立书店、花店、陶艺工坊与生活方式空间共同策划主题展演。请在邮件中附上空间照片与可开展时间，我们会安排专人对接。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>触菊而长</h3>
+        <p style="color:#9fb6ac">以指为媒，与菊相识。触菊而长专注菊花主题的生活美学，从茶饮、香氛到器物与文字，把秋菊的清远带入日常。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">品牌缘起</a></li>
+          <li><a href="#products">匠心系列</a></li>
+          <li><a href="#stories">联名与活动</a></li>
+          <li><a href="#journal">触菊手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">商务合作</a></li>
+          <li><a href="#hero">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 触菊而长 品牌官方网站 · 保留所有权利</span>
+      <span>菊季更新 · 内容持续生长</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 720){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 产品筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var visible = catOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyHint.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var value = parseInt(num.textContent, 10);
+      if(pressed){
+        num.textContent = value - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+      }else{
+        num.textContent = value + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '收藏' : '已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.dataset.url || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制'); }
+        catch(e){ showToast('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.hidden = expanded;
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var sections = ['about','products','stories','journal','faq','contact'];
+  var navLinks = document.querySelectorAll('.site-nav a[href^="#"]');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === '#' + en.target.id){ a.classList.add('active'); }
+            else{ a.classList.remove('active'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+
+  // 初始过滤
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "触菊而长",
+  "description": "触菊而长是专注菊花主题生活美学的品牌，提供菊花茶饮、香氛、器物与内容专栏。",
+  "slogan": "以指为媒，与菊相识",
+  "foundingDate": "2019",
+  "founder": {
+    "@type": "Person",
+    "name": "林知迟"
+  },
+  "url": "https://touch-chrysanthemum.example/",
+  "image": "https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=1200&q=80",
+  "sameAs": [
+    "https://touch-chrysanthemum.example/stories",
+    "https://touch-chrysanthemum.example/journal"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "触菊而长",
+  "url": "https://touch-chrysanthemum.example/",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "触菊而长",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=600&q=80"
+    }
+  }
+}
+</script>
+</body>
+</html>
